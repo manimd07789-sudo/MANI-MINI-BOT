@@ -1,0 +1,5 @@
+node_modules/
+sessions/*
+temp/
+anti_delete_cache/
+config.env
